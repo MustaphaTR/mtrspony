@@ -2035,7 +2035,7 @@ eac_changeling_space_program = {
 
 	ethic = "ethic_fanatic_authoritarian"
 	ethic = "ethic_fanatic_militarist"
-	ethic = "ethic_militarist"
+	ethic = "ethic_xenophobe"
 
 	origin = "origin_default"
 
@@ -2112,7 +2112,7 @@ eac_changeling_space_program_federations = {
 
 	ethic = "ethic_fanatic_authoritarian"
 	ethic = "ethic_fanatic_militarist"
-	ethic = "ethic_militarist"
+	ethic = "ethic_xenophobe"
 
 	origin = "origin_void_dwellers"
 
@@ -2188,7 +2188,7 @@ eac_changeling_space_program_biogenesis = {
 
 	ethic = "ethic_fanatic_authoritarian"
 	ethic = "ethic_fanatic_militarist"
-	ethic = "ethic_militarist"
+	ethic = "ethic_xenophobe"
 
 	origin = "origin_default"
 
@@ -2265,7 +2265,7 @@ eac_changeling_space_program_federations_biogenesis = {
 
 	ethic = "ethic_fanatic_authoritarian"
 	ethic = "ethic_fanatic_militarist"
-	ethic = "ethic_militarist"
+	ethic = "ethic_xenophobe"
 
 	origin = "origin_void_dwellers"
 

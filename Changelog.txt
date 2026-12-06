@@ -307,3 +307,6 @@
 -- Added 3 more flag backgrounds.
 -- With the Willpower DLC, The Crusader State now starts with Great Mosaic origin and Distinguished Admiralty (or Ascensionists without Necroids since that case already gave Distinguished Admiralty) civic.
 -- Fixed Cozy Glow in The Crusader State not getting Home Planet and Previous Job set.
+
+- Version 0.5.2 (XX.12.2026):
+-- Fixed EaCC version of CSP Remnants having both Fanatic Militarist and Militarist ethics; the latter was meant to be Xenophobe.
