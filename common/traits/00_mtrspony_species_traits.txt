@@ -14,8 +14,8 @@ trait_cutie_marks = {
 	allowed_archetypes = { BIOLOGICAL LITHOID }
 	tags = { organic positive leader }
 	custom_tooltip_with_modifiers = trait_cutie_marks_tt
-	triggered_species_modifier = {
-		potential = { has_paragon_dlc = yes }
+	modifier = {
+		leader_species_weight_mult = 0.10
 		leader_trait_selection_options_add = 1
 	}
 	slave_cost = {
@@ -36,13 +36,10 @@ trait_equality_marks = {
 	allowed_archetypes = { BIOLOGICAL LITHOID }
 	tags = { organic negative leader }
 	custom_tooltip_with_modifiers = trait_equality_marks_tt
-	triggered_species_modifier = {
-		potential = { has_paragon_dlc = yes }
-		leader_trait_selection_options_add = -1
-	}
 	modifier = {
 		species_leader_exp_gain = -0.95
 		leader_skill_add = 4
+		leader_trait_selection_options_add = -1
 	}
 	slave_cost = {
 		energy = -500

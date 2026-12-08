@@ -309,4 +309,6 @@
 -- Fixed Cozy Glow in The Crusader State not getting Home Planet and Previous Job set.
 
 - Version 0.5.2 (XX.12.2026):
+-- Cutie Marks trait now gives +10% Leader Recruitment Weight. 
+-- Additional Leader Trait Options modifier from Cutie/Equality Marks traits should now actually work.
 -- Fixed EaCC version of CSP Remnants having both Fanatic Militarist and Militarist ethics; the latter was meant to be Xenophobe.
