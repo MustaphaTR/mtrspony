@@ -190,7 +190,6 @@ country_event = {
 				set_variable = { which = kirin_pops value = 110 }
 			}
 			spawn_other_mtrspony_species = { IGNORE_PC = yes }
-			spawn_mtrspony_pops = { COUNTRY = owner SPECIES = polar_bear }
 		}
 		refresh_leader_pool = yes
 
