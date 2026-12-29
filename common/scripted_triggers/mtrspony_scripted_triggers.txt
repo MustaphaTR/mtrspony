@@ -293,14 +293,22 @@ is_commander_class = {
 }
 
 #leader, pop or species scope (when called with species scope, from subscope can contain a country species related to)
-portrait_has_cutie_marks = {
+species_has_cutie_marks = {
 	if = {
 		limit = { is_scope_type = species }
 
-		has_trait = trait_cutie_marks
+		OR = {
+			has_trait = trait_cutie_marks
+			has_trait = trait_robot_cutie_marks
+		}
 	}
 	else = {
-		species = { has_trait = trait_cutie_marks }
+		species = {
+			OR = {
+				has_trait = trait_cutie_marks
+				has_trait = trait_robot_cutie_marks
+			}
+		}
 	}
 }
 

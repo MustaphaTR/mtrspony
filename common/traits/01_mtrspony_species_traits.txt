@@ -1,0 +1,108 @@
+trait_cutie_marks = {
+	cost = 2
+    category = normal
+	species_possible_add = {
+		can_add_genetic_traits = yes
+	}
+	species_possible_remove = {
+		can_remove_beneficial_genetic_traits = yes
+	}
+	species_possible_merge_remove = {
+		always = yes
+	}
+	opposites = { "trait_equality_marks" "trait_nerve_stapled" }
+	allowed_archetypes = { BIOLOGICAL LITHOID }
+	tags = { organic positive leader }
+	custom_tooltip_with_modifiers = trait_cutie_marks_tt
+	modifier = {
+		leader_species_weight_mult = 0.10
+		leader_trait_selection_options_add = 1
+	}
+	slave_cost = {
+		energy = 500
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+trait_equality_marks = {
+	cost = -2
+    category = normal
+	species_potential_add = {
+		can_do_advanced_gene_modding = yes
+	}
+	opposites = { "trait_cutie_marks" "trait_quick_learners" "trait_slow_learners" "trait_nerve_stapled" }
+	allowed_archetypes = { BIOLOGICAL LITHOID }
+	tags = { organic negative leader }
+	custom_tooltip_with_modifiers = trait_equality_marks_tt
+	modifier = {
+		species_leader_exp_gain = -0.95
+		leader_skill_add = 4
+		leader_trait_selection_options_add = -1
+	}
+	slave_cost = {
+		energy = -500
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+trait_robot_cutie_marks = {
+	cost = 2
+	category = robotic
+	opposites = { "trait_equality_marks" "trait_robot_suppressed" }
+	allowed_archetypes = { ROBOT MACHINE }
+	tags = { machine positive leader }
+
+	# Synth, Machine Intelligence or Individualist Machine
+	species_potential_add = {
+		OR = {
+			can_add_synth_traits = yes
+			owner_is_machine_intelligence = yes
+			owner_is_individual_machine = yes
+		}
+	}
+	custom_tooltip_with_modifiers = trait_robot_cutie_marks_tt
+	modifier = {
+		leader_species_weight_mult = 0.10
+		leader_trait_selection_options_add = 1
+	}
+	slave_cost = {
+		energy = 500
+	}
+	ai_weight = {
+		weight = 0
+	}
+}
+
+trait_robot_equality_marks = {
+	icon = "gfx/interface/icons/traits/trait_equality_marks.dds"
+	cost = -2
+    category = robotic
+	opposites = { "trait_robot_cutie_marks" "trait_robot_learning_algorithms" "trait_robot_repurposed_hardware" "trait_robot_suppressed" }
+	allowed_archetypes = { ROBOT MACHINE }
+	tags = { machine negative leader }
+
+	# Synth, Machine Intelligence or Individualist Machine
+	species_potential_add = {
+		OR = {
+			can_add_synth_traits = yes
+			owner_is_machine_intelligence = yes
+			owner_is_individual_machine = yes
+		}
+	}
+	custom_tooltip_with_modifiers = trait_equality_marks_tt
+	modifier = {
+		species_leader_exp_gain = -0.95
+		leader_skill_add = 4
+		leader_trait_selection_options_add = -1
+	}
+	slave_cost = {
+		energy = -500
+	}
+	ai_weight = {
+		weight = 0
+	}
+}

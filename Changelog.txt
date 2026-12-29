@@ -314,4 +314,5 @@
 -- Fixed EaCC version of CSP Remnants having both Fanatic Militarist and Militarist ethics; the latter was meant to be Xenophobe.
 
 - Version 0.5.3 (XX.12.2026):
+-- Added Talent Protocols and Equality Protocols species traits as Machine counterparts to Cutie Marks and Equality Marks.
 -- Fixed Empire of Frost starting with twice the intended Polar Bear pops.

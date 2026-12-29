@@ -480,7 +480,7 @@ country_event = {
 		}
 		last_created_leader = {
 			if = {
-				limit = { species = { has_trait = trait_cutie_marks } } # Just in case trait was removed, even tho it makes no sense to do it as TSC.
+				limit = { species_has_cutie_marks = yes } # Just in case trait was removed, even tho it makes no sense to do it as TSC.
 
 				remove_cutie_mark_traits = yes
 				add_trait = { trait = leader_trait_cutie_mark_cozy_glow }

@@ -319,7 +319,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = yes
+		#			species_has_cutie_marks = yes
 		#			has_become_psionic = no
 		#			OR = {
 		#				has_cybernetization_stage_1 = yes
@@ -333,7 +333,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = yes
+		#			species_has_cutie_marks = yes
 		#			has_become_psionic = yes
 		#			NOT = {
 		#				has_cybernetization_stage_1 = yes
@@ -347,7 +347,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = yes
+		#			species_has_cutie_marks = yes
 		#			has_become_psionic = yes
 		#			OR = {
 		#				has_cybernetization_stage_1 = yes
@@ -361,7 +361,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = no
+		#			species_has_cutie_marks = no
 		#			has_become_psionic = no
 		#			NOT = {
 		#				has_cybernetization_stage_1 = yes
@@ -375,7 +375,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = no
+		#			species_has_cutie_marks = no
 		#			has_become_psionic = no
 		#			OR = {
 		#				has_cybernetization_stage_1 = yes
@@ -389,7 +389,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = no
+		#			species_has_cutie_marks = no
 		#			has_become_psionic = yes
 		#			NOT = {
 		#				has_cybernetization_stage_1 = yes
@@ -403,7 +403,7 @@ portraits = {
 		#		} }
 		#
 		#		trigger = {
-		#			portrait_has_cutie_marks = no
+		#			species_has_cutie_marks = no
 		#			has_become_psionic = yes
 		#			OR = {
 		#				has_cybernetization_stage_1 = yes

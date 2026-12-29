@@ -236,9 +236,7 @@ country_event = {
 	trigger = {
 		from = {
 			NOT = { leader_class = envoy }
-			species = {
-				has_trait = trait_cutie_marks
-			}
+			species_has_cutie_marks = yes
 			has_cutie_mark_trait = no
 			is_event_leader = no # To disable nodes from getting cutie marks, hopefully doesn't disable anything else.
 		}
@@ -874,7 +872,7 @@ country_event = {
 			}
 			if = {
 				limit = {
-					species = { has_trait = trait_cutie_marks }
+					species_has_cutie_marks = yes
 					has_cutie_mark_trait = no
 					is_event_leader = no # To disable nodes from getting cutie marks, hopefully doesn't disable anything else.
 				}
@@ -886,7 +884,7 @@ country_event = {
 			}
 			else_if = {
 				limit = {
-					species = { NOT = { has_trait = trait_cutie_marks } }
+					species_has_cutie_marks = no
 					has_cutie_mark_trait = yes
 				}
 				remove_cutie_mark_traits = yes
@@ -899,14 +897,14 @@ country_event = {
 			}
 			if = {
 				limit = {
-					species = { has_trait = trait_cutie_marks }
+					species_has_cutie_marks = yes
 					has_cutie_mark_trait = no
 				}
 				give_random_cutie_mark_trait = yes
 			}
 			else_if = {
 				limit = {
-					species = { NOT = { has_trait = trait_cutie_marks } }
+					species_has_cutie_marks = no
 					has_cutie_mark_trait = yes
 				}
 				remove_cutie_mark_traits = yes

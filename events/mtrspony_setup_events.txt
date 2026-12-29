@@ -263,7 +263,7 @@ country_event = {
 	trigger = {
 		is_ai = no
 		is_mtrspony_prescripted_country = no
-		species = { has_trait = trait_cutie_marks }
+		species_has_cutie_marks = yes
 	}
 
 	immediate = {

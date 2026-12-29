@@ -108,7 +108,7 @@ country_event = {
 		from = {
 			species = {
 				has_species_flag = is_scootaloo_species
-				has_trait = trait_cutie_marks
+				species_has_cutie_marks = yes
 			}
 		}
 	}

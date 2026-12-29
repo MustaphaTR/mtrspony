@@ -1,4 +1,23 @@
 defined_text = {
+	name = MTRSPonyGetCutieMarkTraitName
+	text = {
+		trigger = { species = { has_trait = trait_robot_cutie_marks } }
+
+		localization_key = robot_cutie_mark
+	}
+    default = cutie_mark
+}
+defined_text = {
+	name = MTRSPonyGetCutieMarkTraitDesc
+	text = {
+		trigger = { species = { has_trait = trait_robot_cutie_marks } }
+
+		localization_key = robot_cutie_mark_trait
+	}
+    default = cutie_mark_trait
+}
+
+defined_text = {
 	name = MTRSPonyGetStartingSpeciesName
 	text = {
 		trigger = { event_target:mtrspony_species_setup_current_planet@FROM = { owner = { has_mtrspony_pony_portrait = yes } } }
