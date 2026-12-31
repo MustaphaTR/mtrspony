@@ -32,13 +32,14 @@ country_event = {
 		#		set_leader_flag = is_created_leader
 		#		change_leader_portrait = "mtrspony_deer_hjoertur_aagesson_predefined"
 		#		ROOT = {
-		#			leader = {
+		#			leader = { save_event_target_as = prev_leader }
+		#			assign_leader = event_target:leader_hjoertur_aagesson
+		#			event_target:prev_leader = {
 		#				kill_leader = {
 		#					show_notification = no
 		#					fire = yes
 		#				}
 		#			}
-		#			assign_leader = event_target:leader_hjoertur_aagesson
 		#		}
 		#	}
 		#}

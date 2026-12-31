@@ -317,3 +317,4 @@
 -- Added Talent Protocols and Equality Protocols species traits as Machine counterparts to Cutie Marks and Equality Marks.
 -- Added 6 more flag icons.
 -- Fixed Empire of Frost starting with twice the intended Polar Bear pops.
+-- Fixed a buggy election notification appearing at the start as some prescripted empires.
