@@ -315,4 +315,5 @@
 
 - Version 0.5.3 (XX.12.2026):
 -- Added Talent Protocols and Equality Protocols species traits as Machine counterparts to Cutie Marks and Equality Marks.
+-- Added 6 more flag icons.
 -- Fixed Empire of Frost starting with twice the intended Polar Bear pops.
