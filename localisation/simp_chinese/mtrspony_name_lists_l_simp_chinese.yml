@@ -111,6 +111,7 @@
  name_list_mtrspony_namelists_diamond_dog:0 "$PRESCRIPTED_species_diamond_dog$"
  name_list_mtrspony_namelists_dragon:0 "$PRESCRIPTED_species_dragon$"
  name_list_mtrspony_namelists_griffon:0 "$PRESCRIPTED_species_griffon$"
+ name_list_mtrspony_namelists_griffonian_empire:0 "$PRESCRIPTED_species_griffon$ ($EMPIRE_DESIGN_griffonian_empire$)"
  name_list_mtrspony_namelists_hippogriff:0 "$PRESCRIPTED_species_hippogriff$"
  name_list_mtrspony_namelists_kirin:0 "$PRESCRIPTED_species_kirin$"
  name_list_mtrspony_namelists_polar_bear:0 "$PRESCRIPTED_species_polar_bear$"
@@ -2976,6 +2977,7 @@
  DOG_CHR_ilaaliye:0 "Ilaaliye"
 
  # Diamond Dog Surnames
+ DOG_CHR_diamondshield:0 "Diamondshield"
  DOG_CHR_goodboy:0 "Goodboy"
  DOG_CHR_the_old:0 "the Old"
  DOG_CHR_the_brown:0 "the Brown"
@@ -3279,12 +3281,12 @@
  GRIFFON_SHIP_griffonstone:0 "Griffonstone"
 
  # Griffon Battleships
- GRIFFON_SHIP_grover_i:0 "Grover I"
- GRIFFON_SHIP_grover_ii:0 "Grover II"
- GRIFFON_SHIP_grover_iii:0 "Grover III"
- GRIFFON_SHIP_grover_iv:0 "Grover IV"
- GRIFFON_SHIP_grover_v:0 "Grover V"
- GRIFFON_SHIP_grover_vi:0 "Grover VI"
+ GRIFFON_SHIP_grover_i:0 "格罗弗一世"
+ GRIFFON_SHIP_grover_ii:0 "格罗弗二世"
+ GRIFFON_SHIP_grover_iii:0 "格罗弗三世"
+ GRIFFON_SHIP_grover_iv:0 "格罗弗四世"
+ GRIFFON_SHIP_grover_v:0 "格罗弗五世"
+ GRIFFON_SHIP_grover_vi:0 "格罗弗六世"
  GRIFFON_SHIP_griffking:0 "Griffking"
 
  # Griffon Titans
@@ -3447,7 +3449,7 @@
  GRIFFON_ARMY_kaiser:0 "Kaiser"
  GRIFFON_ARMY_gloria:0 "Gloria"
  GRIFFON_ARMY_griffonier:0 "Griffonier"
- GRIFFON_ARMY_grover:0 "Grover"
+ GRIFFON_ARMY_grover:0 "格罗弗"
  GRIFFON_ARMY_treu:0 "Treu"
  GRIFFON_ARMY_seine_majestaet:0 "Seine Majestät"
  GRIFFON_ARMY_heimatwacht:0 "Heimatwacht"
@@ -3734,7 +3736,7 @@
  GRIFFON_CHR_albrecht:0 "Albrecht"
  GRIFFON_CHR_reinhardt:0 "Reinhardt"
  GRIFFON_CHR_strom:0 "Strom"
- GRIFFON_CHR_grover:0 "Grover"
+ GRIFFON_CHR_grover:0 "格罗弗"
 
  # Female Herzlander Griffon Names
  GRIFFON_CHR_jessica:0 "Jessica"
@@ -7608,6 +7610,7 @@
  ZEBRA_CHR_zilkyaton:0 "Zilkyaton"
  ZEBRA_CHR_zassinissa:0 "Zassinissa"
  ZEBRA_CHR_ziempsal:0 "Ziempsal"
+ ZEBRA_CHR_zuan:0 "Zuan"
  ZEBRA_CHR_zuba:0 "Zuba"
 
  # Female Zonician Zebra Names

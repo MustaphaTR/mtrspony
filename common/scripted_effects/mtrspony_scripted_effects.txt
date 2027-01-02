@@ -3099,3 +3099,26 @@ mtrspony_ethic_leader_creator = {
 		exile_leader_as = ethic_leader_exile
 	}
 }
+
+# Called multiple times to set the regnal number.
+generate_imperial_leader = {
+	create_leader = {
+		name = $NAME$
+		use_regnal_name = yes
+		species = ROOT.species
+		gender = $GENDER$
+
+		effect = {
+			ROOT = {
+				leader = { save_event_target_as = prev_leader }
+				assign_leader = PREV
+				event_target:prev_leader = {
+					kill_leader = {
+						show_notification = no
+						fire = yes
+					}
+				}
+			}
+		}
+	}
+}

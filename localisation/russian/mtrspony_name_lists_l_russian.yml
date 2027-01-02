@@ -111,6 +111,7 @@
  name_list_mtrspony_namelists_diamond_dog:0 "$PRESCRIPTED_species_diamond_dog$"
  name_list_mtrspony_namelists_dragon:0 "$PRESCRIPTED_species_dragon$"
  name_list_mtrspony_namelists_griffon:0 "$PRESCRIPTED_species_griffon$"
+ name_list_mtrspony_namelists_griffonian_empire:0 "$PRESCRIPTED_species_griffon$ ($EMPIRE_DESIGN_griffonian_empire$)"
  name_list_mtrspony_namelists_hippogriff:0 "$PRESCRIPTED_species_hippogriff$"
  name_list_mtrspony_namelists_kirin:0 "$PRESCRIPTED_species_kirin$"
  name_list_mtrspony_namelists_polar_bear:0 "$PRESCRIPTED_species_polar_bear$"
@@ -871,7 +872,7 @@
  DEER_CHR_haraldur:0 "Haraldur"
  DEER_CHR_hermann:0 "Hermann"
  DEER_CHR_gisli:0 "Gísli"
- DEER_CHR_hjoertur:0 "Hjörtur"
+ DEER_CHR_hjoertur:0 "Йортюр"
  DEER_CHR_johann:0 "Jóhann"
  DEER_CHR_lorens:0 "Lórens"
  DEER_CHR_oddleifur:0 "Oddleifur"
@@ -905,7 +906,7 @@
  DEER_CHR_asgeirsson:0 "Ásgeirsson"
  DEER_CHR_bjarnason:0 "Bjarnason"
  DEER_CHR_bjoernsson:0 "Björnsson"
- DEER_CHR_aagesson:0 "Aagesson"
+ DEER_CHR_aagesson:0 "Огессон"
  DEER_CHR_astrathursson:0 "Astrathursson"
  DEER_CHR_baldursson:0 "Baldursson"
  DEER_CHR_bjoernsson:0 "Björnsson"
@@ -2854,7 +2855,7 @@
  
  ### Diamond Dog Character Names
  # Male Diamond Dog Names
- DOG_CHR_rover:0 "Rover"
+ DOG_CHR_rover:0 "Ровер"
  DOG_CHR_fido:0 "Fido"
  DOG_CHR_spot:0 "Spot"
  DOG_CHR_barnaby:0 "Barnaby"
@@ -2929,7 +2930,7 @@
  DOG_CHR_waardiyaha:0 "Waardiyaha"
 
  # Female Diamond Dog Names
- DOG_CHR_molly:0 "Molly"
+ DOG_CHR_molly:0 "Молли"
  DOG_CHR_rosey:0 "Rosey"
  DOG_CHR_bella:0 "Bella"
  DOG_CHR_lassie:0 "Lassie"
@@ -2976,6 +2977,7 @@
  DOG_CHR_ilaaliye:0 "Ilaaliye"
 
  # Diamond Dog Surnames
+ DOG_CHR_diamondshield:0 "Алмазный Щит"
  DOG_CHR_goodboy:0 "Goodboy"
  DOG_CHR_the_old:0 "the Old"
  DOG_CHR_the_brown:0 "the Brown"
@@ -3279,12 +3281,12 @@
  GRIFFON_SHIP_griffonstone:0 "Griffonstone"
 
  # Griffon Battleships
- GRIFFON_SHIP_grover_i:0 "Grover I"
- GRIFFON_SHIP_grover_ii:0 "Grover II"
- GRIFFON_SHIP_grover_iii:0 "Grover III"
- GRIFFON_SHIP_grover_iv:0 "Grover IV"
- GRIFFON_SHIP_grover_v:0 "Grover V"
- GRIFFON_SHIP_grover_vi:0 "Grover VI"
+ GRIFFON_SHIP_grover_i:0 "Гровер I"
+ GRIFFON_SHIP_grover_ii:0 "Гровер II"
+ GRIFFON_SHIP_grover_iii:0 "Гровер III"
+ GRIFFON_SHIP_grover_iv:0 "Гровер IV"
+ GRIFFON_SHIP_grover_v:0 "Гровер V"
+ GRIFFON_SHIP_grover_vi:0 "Гровер VI"
  GRIFFON_SHIP_griffking:0 "Griffking"
 
  # Griffon Titans
@@ -3447,7 +3449,7 @@
  GRIFFON_ARMY_kaiser:0 "Kaiser"
  GRIFFON_ARMY_gloria:0 "Gloria"
  GRIFFON_ARMY_griffonier:0 "Griffonier"
- GRIFFON_ARMY_grover:0 "Grover"
+ GRIFFON_ARMY_grover:0 "Гровер"
  GRIFFON_ARMY_treu:0 "Treu"
  GRIFFON_ARMY_seine_majestaet:0 "Seine Majestät"
  GRIFFON_ARMY_heimatwacht:0 "Heimatwacht"
@@ -3734,7 +3736,7 @@
  GRIFFON_CHR_albrecht:0 "Albrecht"
  GRIFFON_CHR_reinhardt:0 "Reinhardt"
  GRIFFON_CHR_strom:0 "Strom"
- GRIFFON_CHR_grover:0 "Grover"
+ GRIFFON_CHR_grover:0 "Гровер"
 
  # Female Herzlander Griffon Names
  GRIFFON_CHR_jessica:0 "Jessica"
@@ -7608,6 +7610,7 @@
  ZEBRA_CHR_zilkyaton:0 "Zilkyaton"
  ZEBRA_CHR_zassinissa:0 "Zassinissa"
  ZEBRA_CHR_ziempsal:0 "Ziempsal"
+ ZEBRA_CHR_zuan:0 "Зуан"
  ZEBRA_CHR_zuba:0 "Zuba"
 
  # Female Zonician Zebra Names
@@ -7651,7 +7654,7 @@
  ZEBRA_CHR_zilkiramid:0 "Zilkiramid"
  ZEBRA_CHR_zilosirid:0 "Zilosirid"
  ZEBRA_CHR_zisgo:0 "Zisgo"
- ZEBRA_CHR_gerzalid:0 "Gerzalid"
+ ZEBRA_CHR_gerzalid:0 "Герзалид"
  ZEBRA_CHR_zammid:0 "Zammid"
  ZEBRA_CHR_zugarid:0 "Zugarid"
  ZEBRA_CHR_zashhid:0 "Zashhid"

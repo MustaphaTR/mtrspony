@@ -111,6 +111,7 @@
  name_list_mtrspony_namelists_diamond_dog:0 "$PRESCRIPTED_species_diamond_dog$"
  name_list_mtrspony_namelists_dragon:0 "$PRESCRIPTED_species_dragon$"
  name_list_mtrspony_namelists_griffon:0 "$PRESCRIPTED_species_griffon$"
+ name_list_mtrspony_namelists_griffonian_empire:0 "$PRESCRIPTED_species_griffon$ ($EMPIRE_DESIGN_griffonian_empire$)"
  name_list_mtrspony_namelists_hippogriff:0 "$PRESCRIPTED_species_hippogriff$"
  name_list_mtrspony_namelists_kirin:0 "$PRESCRIPTED_species_kirin$"
  name_list_mtrspony_namelists_polar_bear:0 "$PRESCRIPTED_species_polar_bear$"
@@ -2976,6 +2977,7 @@
  DOG_CHR_ilaaliye:0 "Ilaaliye"
 
  # Diamond Dog Surnames
+ DOG_CHR_diamondshield:0 "Diamondshield"
  DOG_CHR_goodboy:0 "Goodboy"
  DOG_CHR_the_old:0 "the Old"
  DOG_CHR_the_brown:0 "the Brown"
@@ -7608,6 +7610,7 @@
  ZEBRA_CHR_zilkyaton:0 "Zilkyaton"
  ZEBRA_CHR_zassinissa:0 "Zassinissa"
  ZEBRA_CHR_ziempsal:0 "Ziempsal"
+ ZEBRA_CHR_zuan:0 "Zuan"
  ZEBRA_CHR_zuba:0 "Zuba"
 
  # Female Zonician Zebra Names

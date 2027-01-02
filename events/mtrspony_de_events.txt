@@ -10,17 +10,13 @@ country_event = {
 		has_country_flag = diamond_empire
 	}
 	immediate = {
-		create_leader = {
-			name = "PRESCRIPTED_ruler_name_rover_diamondshield"
+		clone_leader = {
+			target = leader
 			custom_description = "PRESCRIPTED_ruler_name_rover_diamondshield_desc"
-			species = ROOT.species
-			gender = male
-			class = official
 			skill = 1
 			set_age = 51
 			background_ethic = ethic_authoritarian
 			skip_background_generation = yes
-			randomize_traits = no
 			traits = {
 				trait = trait_imperial_heir
 

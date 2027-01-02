@@ -10,18 +10,14 @@ country_event = {
 		has_country_flag = jarldom_of_faust
 	}
 	immediate = {
-		#create_leader = {
-		#	name = "PRESCRIPTED_ruler_name_hjoertur_aagesson"
+		#clone_leader = {
+		#	target = leader
 		#	custom_description = "PRESCRIPTED_ruler_name_hjoertur_aagesson_desc"
-		#	species = ROOT.species
-		#	gender = male
-		#	class = official
 		#	skill = 1
 		#	set_age = 42
 		#	background_job = "noble"
 		#	background_ethic = "ethic_milistarist"
 		#	skip_background_generation = yes
-		#	randomize_traits = no
 		#	traits = {
 		#		1 = leader_trait_trailblazer
 		#	}

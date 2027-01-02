@@ -651,7 +651,7 @@ novyy_stalliongrad = {
 
 	empire_flag = {
 		icon = {
-			category = "eqsatwarequus3"
+			category = "eqsatwarequus4"
 			file = "STG.dds"
 		}
 		background = {
@@ -726,7 +726,7 @@ novyy_stalliongrad_megacorps = {
 
 	empire_flag = {
 		icon = {
-			category = "eqsatwarequus3"
+			category = "eqsatwarequus4"
 			file = "STG.dds"
 		}
 		background = {
@@ -1539,7 +1539,7 @@ griffonian_empire = {
 		name = "PRESCRIPTED_species_griffon"
 		plural = "PRESCRIPTED_species_plural_griffon"
 		adjective = "PRESCRIPTED_species_adjective_griffon"
-		name_list = "mtrspony_namelists_griffon"
+		name_list = "mtrspony_namelists_griffonian_empire"
 		trait = "trait_organic"
 		trait = "trait_thrifty"
 		trait = "trait_resilient"
@@ -1586,7 +1586,10 @@ griffonian_empire = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_grover_xi"
+		name = {
+			first_name = GRIFFON_CHR_grover
+			second_name = GRIFFON_CHR_von_greifenstein
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_kaiser"
 		ruler_title_female = "PRESCRIPTED_ruler_title_kaiserin"
 		gender = male
@@ -1658,7 +1661,10 @@ faustian_technate = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_zuan_gerzalid"
+		name = {
+			first_name = ZEBRA_CHR_zuan
+			second_name = ZEBRA_CHR_gerzalid
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_director"
 		ruler_title_female = "PRESCRIPTED_ruler_title_directoress"
 		gender = male
@@ -1733,7 +1739,10 @@ jarldom_of_faust = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_hjoertur_aagesson"
+		name = {
+			first_name = DEER_CHR_hjoertur
+			second_name = DEER_CHR_aagesson
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_jarl"
 		ruler_title_female = "PRESCRIPTED_ruler_title_jarl_female"
 		gender = male
@@ -1808,7 +1817,10 @@ jarldom_of_faust_paragons = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_hjoertur_aagesson"
+		name = {
+			first_name = DEER_CHR_hjoertur
+			second_name = DEER_CHR_aagesson
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_jarl"
 		ruler_title_female = "PRESCRIPTED_ruler_title_jarl_female"
 		gender = male
@@ -1883,7 +1895,10 @@ jarldom_of_faust_grand_archive = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_hjoertur_aagesson"
+		name = {
+			first_name = DEER_CHR_hjoertur
+			second_name = DEER_CHR_aagesson
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_jarl"
 		ruler_title_female = "PRESCRIPTED_ruler_title_jarl_female"
 		gender = male
@@ -1958,7 +1973,10 @@ jarldom_of_faust_paragons_grand_archive = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_hjoertur_aagesson"
+		name = {
+			first_name = DEER_CHR_hjoertur
+			second_name = DEER_CHR_aagesson
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_jarl"
 		ruler_title_female = "PRESCRIPTED_ruler_title_jarl_female"
 		gender = male
@@ -3263,7 +3281,10 @@ diamond_empire = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_rover_diamondshield"
+		name = {
+			first_name = DOG_CHR_rover
+			second_name = DOG_CHR_diamondshield
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_emperor"
 		ruler_title_female = "PRESCRIPTED_ruler_title_empress"
 		heir_title = "PRESCRIPTED_ruler_title_prince"
@@ -3341,7 +3362,10 @@ diamond_empire_overlord = {
 	}
 
 	ruler = {
-		name = "PRESCRIPTED_ruler_name_rover_diamondshield"
+		name = {
+			first_name = DOG_CHR_rover
+			second_name = DOG_CHR_diamondshield
+		}
 		ruler_title = "PRESCRIPTED_ruler_title_emperor"
 		ruler_title_female = "PRESCRIPTED_ruler_title_empress"
 		heir_title = "PRESCRIPTED_ruler_title_prince"
