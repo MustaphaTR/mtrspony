@@ -145,8 +145,8 @@
  leader_trait_cutie_mark_endurance:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_endurance$)"
  cutie_mark_learning:0 "Quick Learner"
  leader_trait_cutie_mark_learning:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_learning$)"
- cutie_mark_talented:0 "$trait_talented$"
- leader_trait_cutie_mark_talent:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_talented$)"
+ cutie_mark_talent:0 "$trait_talented$"
+ leader_trait_cutie_mark_talent:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_talent$)"
 
  leader_trait_mtrspony_dwarf:0 "Dwarf"
  leader_trait_mtrspony_dwarf_desc:0 "Whether for genetic or environmental reasons, this leader did not grow as much as their species typically do, leading to them being underestimated by those who don't know them well."

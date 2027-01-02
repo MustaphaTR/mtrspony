@@ -145,8 +145,8 @@
  leader_trait_cutie_mark_endurance:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_endurance$)"
  cutie_mark_learning:0 "Quick Learner"
  leader_trait_cutie_mark_learning:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_learning$)"
- cutie_mark_talented:0 "$trait_talented$"
- leader_trait_cutie_mark_talent:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_talented$)"
+ cutie_mark_talent:0 "$trait_talented$"
+ leader_trait_cutie_mark_talent:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_talent$)"
 
  leader_trait_redeemed_villain:0 "Redeemed Villain"
  leader_trait_redeemed_villain_desc:0 "This leader has a past of villainy, but they have sworn off of it and has since switched to the side of the good."

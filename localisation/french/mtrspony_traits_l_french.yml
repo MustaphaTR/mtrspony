@@ -69,7 +69,7 @@
  leader_trait_cutie_mark_particles:0 "[MTRSPonyGetCutieMarkTraitName] ($cutie_mark_particles$)"
  leader_trait_cutie_mark_particles_desc:0 "With a special talent towards Particles, this [Root.GetClass] can more effectively make use of them in their jobs."
 
-_cutie_mark_biology:0 "Biologie"
+ cutie_mark_biology:0 "Biologie"
  leader_trait_cutie_mark_biology:0 "[MTRSPonyGetCutieMarkTraitName] $_cutie_mark_biology$)"
  leader_trait_cutie_mark_biology_desc:0 "With a special talent towards Biology, this [Root.GetClass] can more effectively make use of it in their jobs."
  cutie_mark_farming:0 "Agriculture"
